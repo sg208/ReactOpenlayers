@@ -1,6 +1,6 @@
 # Design
 
-PURPOSE: architecture · data flow · key decisions. Maintained by enggflo (`/enggflo-init`).
+PURPOSE: architecture · data flow · key decisions.
 
 ## Architecture
 
