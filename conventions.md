@@ -1,6 +1,6 @@
 # Conventions
 
-PURPOSE: patterns the repo follows implicitly (ESLint flat config in `eslint.config.js`; no Prettier, formatting is by convention). Maintained by enggflo (`/enggflo-init`).
+PURPOSE: patterns the repo follows implicitly (ESLint flat config in `eslint.config.js`; no Prettier, formatting is by convention).
 
 ## Naming
 
